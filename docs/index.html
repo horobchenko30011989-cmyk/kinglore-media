@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Lore — история Warcraft в бумажном мире</title>
+<meta name="description" content="King Lore: лор Warcraft в стиле бумажной диорамы. Короткие истории, мифы, новости WoW и наши ведущие — Эльф и Гоблин.">
+<meta property="og:title" content="King Lore — история Warcraft в бумажном мире">
+<meta property="og:description" content="Лор, мифы и новости WoW. Каждый день — новый квест.">
+<meta property="og:image" content="img/cover.jpg">
+<style>
+@font-face{font-family:Yeseva;src:url(fonts/YesevaOne-Regular.ttf)}
+@font-face{font-family:Nunito;src:url(fonts/Nunito.ttf)}
+:root{--ink:#3e2412;--gold:#b07a1e;--paper:#f4e6c6;--dark:#1d140d;--card:#2a1d12}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--dark);color:#f3e7cf;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+header.hero::before{content:"";position:absolute;inset:0;background:url(img/bg.jpg) center/cover;filter:blur(6px) brightness(.45);transform:scale(1.08)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-family:Yeseva,serif;font-size:clamp(42px,6vw,76px);line-height:1.05;color:#ffd77a;text-shadow:0 3px 18px rgba(0,0,0,.6)}
+.hero p.lead{font-size:clamp(18px,2.1vw,22px);margin:18px 0 28px;max-width:34ch;color:#f6ead2}
+.hero img{width:100%;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.6);border:3px solid #c9963a}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:700;background:#ffd77a;color:#2a1708;transition:transform .15s}
+.btn.alt{background:transparent;color:#ffd77a;border:2px solid #ffd77a}
+.btn:hover{transform:translateY(-2px)}
+section{padding:80px 0}
+h2{font-family:Yeseva,serif;font-size:clamp(30px,4vw,44px);color:#ffd77a;margin-bottom:10px}
+.sub{color:#d8c6a3;margin-bottom:36px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid #4a3420;border-radius:16px;padding:24px;text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:#c9963a}
+.card h3{font-family:Yeseva,serif;font-size:22px;color:#ffe2a0;margin-bottom:6px}
+.card p{color:#d8c6a3;font-size:15px}
+.card .tag{font-size:13px;color:#c9963a;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.hosts{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.host{background:var(--paper);color:var(--ink);border-radius:18px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.host img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.host div{padding:22px}
+.host h3{font-family:Yeseva,serif;font-size:26px;margin-bottom:6px}
+.host q{display:block;margin-top:10px;font-style:italic;color:#7a4a10}
+.soon{background:linear-gradient(135deg,#3a2614,#22170d);border:2px dashed #c9963a;border-radius:20px;padding:40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}
+.soon img{width:100%;border-radius:14px}
+.soon ul{margin:14px 0 22px 20px;color:#e9dabd}
+footer{padding:40px 0;border-top:1px solid #3a2a1a;color:#a8977a;font-size:14px}
+footer a{color:#d9b56a}
+@media(max-width:800px){.hero .wrap,.hosts,.soon{grid-template-columns:1fr}header.hero{min-height:auto;padding:60px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Вся история Warcraft — в бумажном мире</h1>
+   <p class="lead">Короткие истории, мифы и тайны Азерота, собранные из бумаги и света. Каждый день — новый квест.</p>
+   <div class="btns">
+    <a class="btn" href="https://www.youtube.com/@king-lore-z5m" target="_blank" rel="noopener">Смотреть на YouTube</a>
+    <a class="btn alt" href="https://www.instagram.com/channelkinglore/" target="_blank" rel="noopener">Instagram</a>
+   </div>
+  </div>
+  <img src="img/cover.jpg" alt="Эльф и Гоблин — ведущие King Lore">
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <h2>Где нас найти</h2>
+  <p class="sub">Выбирай, где удобнее: истории выходят каждый день.</p>
+  <div class="grid">
+   <a class="card" href="https://www.youtube.com/@king-lore-z5m" target="_blank" rel="noopener"><span class="tag">YouTube · RU</span><h3>King Lore</h3><p>Shorts и большие истории: от первого Короля-лича до падения Кель'Таласа.</p></a>
+   <a class="card" href="https://www.youtube.com/@kinglore-n3y" target="_blank" rel="noopener"><span class="tag">YouTube · EN</span><h3>King Lore English</h3><p>The same paper-world stories of Azeroth — in English.</p></a>
+   <a class="card" href="https://www.instagram.com/channelkinglore/" target="_blank" rel="noopener"><span class="tag">Instagram</span><h3>@channelkinglore</h3><p>Новости WoW 4 раза в день, «Миф или правда» и скетчи Эльфа и Гоблина.</p></a>
+   <a class="card" href="https://t.me/mir_mmorpg" target="_blank" rel="noopener"><span class="tag">Telegram</span><h3>Мир MMORPG</h3><p>Все новости MMORPG, а WoW — главный герой.</p></a>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <h2>Наши ведущие</h2>
+  <p class="sub">Один десять тысяч лет хранит знания Азерота. Второй десять тысяч раз пытался их продать.</p>
+  <div class="hosts">
+   <div class="host"><img src="img/elf.jpg" alt="Эльф"><div><h3>Эльф</h3><p>Благородный хранитель знаний. Рассказывает лор торжественно и с любовью — пока его не перебьют.</p><q>«Подпишись — и каждый день тебя ждёт новый квест».</q></div></div>
+   <div class="host"><img src="img/goblin.jpg" alt="Гоблин"><div><h3>Гоблин</h3><p>Делец, циник и главный критик бесплатного лора. Всё переводит в голду.</p><q>«Время — деньги, ушастый! А подписка — бесплатно. Пока что».</q></div></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="soon">
+   <img src="img/scroll.jpg" alt="Свиток">
+   <div>
+    <span class="card tag" style="all:unset;color:#c9963a;font-weight:700;letter-spacing:.04em">СКОРО</span>
+    <h2>Персональное видео от наших героев</h2>
+    <p>Наш персонаж поздравит твоего игрового героя голосом — по нику, классу и гильдии:</p>
+    <ul>
+     <li>убил босса или наконец выбил маунта</li>
+     <li>день рождения согильдийца</li>
+     <li>«ты опять стоял в огне» — дружеский подкол</li>
+    </ul>
+    <a class="btn" href="https://www.instagram.com/channelkinglore/" target="_blank" rel="noopener">Хочу такое — напиши нам</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  King Lore — фанатский проект о вселенной Warcraft. Warcraft и World of Warcraft — товарные знаки Blizzard Entertainment; проект не связан с Blizzard.
+  · <a href="https://github.com/horobchenko30011989-cmyk/kinglore-media/blob/main/PRIVACY.md">Политика конфиденциальности</a>
+ </div>
+</footer>
+</body>
+</html>
