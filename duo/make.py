@@ -7,8 +7,12 @@ import numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 D=os.path.dirname(os.path.abspath(__file__)); R=os.path.dirname(D)
 sys.path.insert(0,D); from subs_fill import fill,count
-N=int(sys.argv[1]); OUT=f"{D}/out/{N:02d}"; os.makedirs(OUT,exist_ok=True)
-name,lines=json.load(open(f"{D}/scripts.json"))[N-1]
+ARG=sys.argv[1]
+if ARG.endswith(".json"):   # свой сценарий: {"name":..,"lines":[["Э","текст"],["Г","текст"]],"id":"news_2026-12-13"}
+    J=json.load(open(ARG)); name,lines=J["name"],J["lines"]; TAGID=J["id"]; N=abs(hash(TAGID))%1000
+else:
+    N=int(ARG); name,lines=json.load(open(f"{D}/scripts.json"))[N-1]; TAGID=f"{N:02d}"
+OUT=f"{D}/out/{TAGID}"; os.makedirs(OUT,exist_ok=True)
 SUBS=count()
 VO={"Э":"cjVigY5qzO86Huf0OWal","Г":"mgZYFBDKPJGhiZEAcf4X"}
 TAG={"Э":"","Г":"[sarcastically] "}
@@ -73,7 +77,7 @@ for k in range(NF):
     fr=cv2.warpAffine(fr,Mx,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     p.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes())
 p.stdin.close(); p.wait()
-DUR=NF/FPS; final=f"{D}/out/duo_{N:02d}.mp4"
+DUR=NF/FPS; final=f"{D}/out/duo_{TAGID}.mp4"
 subprocess.run(["ffmpeg","-v","error","-y","-i",f"{OUT}/vid.mp4","-i",f"{OUT}/dialog.wav","-i",f"{D}/music.mp3","-filter_complex",
  f"[1]apad[v];[2]volume=0.14,afade=t=in:d=0.5,afade=t=out:st={DUR-1.5:.2f}:d=1.5[m];[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
  "-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-b:a","192k","-t",f"{DUR:.2f}",final],check=True)
