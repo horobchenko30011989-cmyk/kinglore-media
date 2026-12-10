@@ -6,10 +6,13 @@ import json,sys,os,textwrap
 from PIL import Image,ImageDraw,ImageFont
 D=os.path.dirname(os.path.abspath(__file__)); R=os.path.dirname(D)
 s=json.load(open(sys.argv[1])); out=sys.argv[2]
-INK=(62,36,18); GOLD=(150,90,20); CX=555; TOP=265; BOTTOM=1110; MAXW=700
+INK=(62,36,18); GOLD=(150,90,20)
+TPL=s.get("template","parchment")  # parchment | scroll_elf|scroll_goblin|scroll_orc|scroll_undead|scroll_draenei|scroll_troll
+if TPL.startswith("scroll_"): CX=524; TOP=330; BOTTOM=1110; MAXW=760; BG=f"{R}/templates/{TPL}.jpg"
+else: CX=555; TOP=265; BOTTOM=1110; MAXW=700; BG=f"{R}/templates/parchment.webp"
 def F(n,sz): return ImageFont.truetype(f"{D}/{n}",sz)
 def layout(k):
-    im=Image.open(f"{R}/templates/parchment.webp").convert("RGB"); d=ImageDraw.Draw(im)
+    im=Image.open(BG).convert("RGB"); d=ImageDraw.Draw(im)
     def c(t,y,f,fill): d.text((CX-d.textlength(t,font=f)/2,y),t,font=f,fill=fill)
     def wrap(t,f):
         words=t.split(); lines=[]; cur=""
