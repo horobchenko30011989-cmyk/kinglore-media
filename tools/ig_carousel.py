@@ -1,7 +1,8 @@
 # ig_carousel.py spec.json outdir — 1080x1350 slides: blurred bg, sharp 16:9 image, big title + text
 import json,sys,os
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-W,H=1080,1350; F='/home/user/king-lore-shorts/build/fonts/'
+W,H=1080,1350
+F=next((d for d in [os.environ.get('KL_FONTS',''),os.path.join(os.path.dirname(os.path.abspath(__file__)),'fonts')+'/',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','docs','fonts')+'/','/home/user/kinglore-media/docs/fonts/','/home/user/king-lore-shorts/build/fonts/'] if d and os.path.exists(os.path.join(d,'Nunito.ttf'))),'/home/user/king-lore-shorts/build/fonts/')
 TITLE=F+'YesevaOne-Regular.ttf'; BODY=F+'Nunito.ttf'
 GOLD=(240,200,110); WHITE=(245,240,230)
 def fit(d,t,font,sz,maxw):
