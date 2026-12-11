@@ -16,12 +16,21 @@ OUT=f"{D}/out/{TAGID}"; os.makedirs(OUT,exist_ok=True)
 SUBS=count()
 VO={"Э":"cjVigY5qzO86Huf0OWal","Г":"mgZYFBDKPJGhiZEAcf4X"}
 TAG={"Э":"","Г":"[sarcastically] "}
+import hashlib,shutil
+CACHE=f"{D}/cache"; os.makedirs(CACHE,exist_ok=True)
 def tts(v,text,out):
-    if os.path.exists(out): return
+    # кеш по (голос, модель, текст, настройки): тот же текст не озвучивается дважды; изменённый текст — всегда заново
     b={"text":text,"model_id":"eleven_v3","voice_settings":{"stability":0.5}}
-    r=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v}?output_format=mp3_44100_128",
-        data=json.dumps(b).encode(),headers={"xi-api-key":"proxy-injected","Content-Type":"application/json"})
-    open(out,"wb").write(urllib.request.urlopen(r,timeout=120).read())
+    key=hashlib.sha1(json.dumps([v,b],ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:16]
+    c=f"{CACHE}/{key}.mp3"
+    if not os.path.exists(c):
+        r=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v}?output_format=mp3_44100_128",
+            data=json.dumps(b).encode(),headers={"xi-api-key":"proxy-injected","Content-Type":"application/json"})
+        data=urllib.request.urlopen(r,timeout=120).read()
+        if len(data)<2000: raise SystemExit(f"TTS: пустой ответ для «{text[:30]}»")
+        open(c,"wb").write(data)
+        with open(f"{CACHE}/log.csv","a") as lg: lg.write(f"{key},{v},{len(text)},{text[:40].replace(',',' ')}\n")
+    shutil.copy(c,out)
 SR=44100; parts=[np.zeros(int(SR*0.3),np.float32)]; t=0.3; segs=[]
 for i,(sp,tx) in enumerate(lines):
     tx=fill(tx,SUBS); f=f"{OUT}/l{i:02d}.mp3"; tts(VO[sp],TAG[sp]+tx,f)
@@ -78,7 +87,13 @@ for k in range(NF):
     p.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes())
 p.stdin.close(); p.wait()
 DUR=NF/FPS; final=f"{D}/out/duo_{TAGID}.mp4"
+MIX=f"[1]apad[v];[2]volume=0.14,afade=t=in:d=0.5,afade=t=out:st={DUR-1.5:.2f}:d=1.5[m];[v][m]amix=inputs=2:duration=first:normalize=0"
+# двухпроходная нормализация: однопроходный loudnorm давал ~-15.8 LUFS вместо -14 (qc.py, 11.12)
+_m=subprocess.run(["ffmpeg","-hide_banner","-i",f"{OUT}/dialog.wav","-i",f"{OUT}/dialog.wav","-i",f"{D}/music.mp3","-filter_complex",
+ MIX+",loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json[a]","-map","[a]","-t",f"{DUR:.2f}","-f","null","-"],capture_output=True,text=True).stderr
+_j=json.loads(_m[_m.rindex("{"):_m.rindex("}")+1])
+LN=f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={_j['input_i']}:measured_TP={_j['input_tp']}:measured_LRA={_j['input_lra']}:measured_thresh={_j['input_thresh']}:offset={_j['target_offset']}:linear=true"
 subprocess.run(["ffmpeg","-v","error","-y","-i",f"{OUT}/vid.mp4","-i",f"{OUT}/dialog.wav","-i",f"{D}/music.mp3","-filter_complex",
- f"[1]apad[v];[2]volume=0.14,afade=t=in:d=0.5,afade=t=out:st={DUR-1.5:.2f}:d=1.5[m];[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
+ MIX+","+LN+"[a]",
  "-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-b:a","192k","-t",f"{DUR:.2f}",final],check=True)
 print("OK",final,round(DUR,1),"subs",SUBS,"|",name)
