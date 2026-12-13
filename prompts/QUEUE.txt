@@ -1,0 +1,19 @@
+ОЧЕРЕДЬ ЗАДАНИЙ ДЛЯ CLAUDE В CHROME (ведёт «Главный — штаб студии»; сверху вниз)
+
+Правила:
+- Работаешь ТОЛЬКО ты (Claude в Chrome). Агента Haru и другие помощники Grok не запускай.
+- В Grok одна генерация за раз: следующую запускай, когда закончилась предыдущая.
+- Бери первое задание, для которого в репозитории horobchenko30011989-cmyk/king-lore ещё НЕТ готовой ветки (проверь список веток на github.com). Ветка готова, если в ней лежат все файлы задания.
+- Каждое задание: открой его файл по ссылке и делай по порядку (листы → картинки → видео). Видео только HD 720p (720×1280).
+- Загрузка: через github.com, ветка transfer/<имя задания> от main, папка incoming/transfer/<имя задания>/. Сначала картинки, потом видео (тем же коммитом или следующим).
+- Дневной лимит Grok: загрузи готовое, напиши владельцу, что осталось, и продолжи завтра с того же места.
+- Закончил задание — сразу бери следующее, не спрашивая.
+
+ЗАДАНИЯ:
+1. mc01video (только HD-версии видео 01, 02, 05, 08) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc01_video.txt  · ветка transfer/mc01video
+2. mc02 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc02_herobrine.txt
+3. d01 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/d01_sanctuary.txt
+4. mc03 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc03_creeper.txt
+5. d02 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/d02_lilith.txt  (референсы: d01_sheet_lilith.jpg, d01_sheet_inarius.jpg)
+6. pw01 … pw10 (Paper Worlds) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/pw_NN_<тема>.txt  · ветки transfer/pwNN
+(новые задания я добавляю в конец списка)
