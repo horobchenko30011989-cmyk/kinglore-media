@@ -22,4 +22,5 @@
 5. d02 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/d02_lilith.txt  (референсы: d01_sheet_lilith.jpg, d01_sheet_inarius.jpg)
 6. pw01 … pw10 (Paper Worlds) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/pw_NN_<тема>.txt  · ветки transfer/pwNN
 7. gnome02 (Басня старого гнома №2, топ-3 боссов) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/gnome02_bosses.txt  · ветка transfer/gnome02 · только 5 сцен (картинка + видео), клипы гнома НЕ делать
-СТОП после gnome02: по решению владельца (13.12) после этих заданий пауза. Новых заданий не будет, пока владелец не скажет. Закончил gnome02 — напиши владельцу «очередь закончена» и остановись.
+8. petya_sheets (сериал «СКУФ», 4 листа персонажей, только картинки 16:9, без видео) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya_sheets.txt  · ветка transfer/petya_sheets · добавлено по решению владельца 13.12
+СТОП после petya_sheets: по решению владельца (13.12) после этих заданий пауза. Новых заданий не будет, пока владелец не скажет. Закончил petya_sheets — напиши владельцу «очередь закончена» и остановись.

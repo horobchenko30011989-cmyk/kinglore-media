@@ -1,0 +1,17 @@
+ЗАДАНИЕ petya_sheets — листы персонажей сериала «СКУФ» (Instagram), 4 картинки, БЕЗ видео.
+Формат: 16:9 (1792×1008). Файлы: petya_sheet_petya.jpg, petya_sheet_wife.jpg, petya_sheet_mom.jpg, petya_sheet_oleg.jpg
+Ветка transfer/petya_sheets, папка incoming/transfer/petya_sheets/, с SHA256SUMS.
+Общий хвост для каждого листа (STYLE):
+CHARACTER SHEET, 16:9, laid out on a wooden craft table with scissors, a glue jar, paper scraps and warm lamp light. The character is a handcrafted paper-craft figure: folded and cut textured paper and thin card, visible paper fibres, soft creases, glued seams, slightly uneven hand-cut edges, simple expressive face. Comedy sitcom tone, warm colours. Each pose is the SAME character with the same face, hair, clothes and colours. NOT a 3D render: no glossy plastic CGI, no video-game screenshot look, no photorealism, no anime. No text, no letters, no numbers, no logos.
+
+1) petya_sheet_petya.jpg
+A paper-craft character sheet of PETYA, a 37-year-old lazy gamer husband: round soft belly, stubble, messy dark hair with a small bald spot, tired puffy eyes, stained grey hoodie, sweatpants, slippers. He ALWAYS wears a big gaming headset and sits in a worn gaming chair in front of a glowing monitor (the monitor screen shows only coloured light, no text). Show 5 versions in a row, all at the computer: 1) focused, tongue out, gripping the mouse; 2) triumphant, both fists up; 3) devastated, hands on head, near tears; 4) bored blank stare while someone talks to him; 5) mouth open waiting to be fed, eyes still on the screen. ONLY Petya on the sheet, no other characters. + STYLE
+
+2) petya_sheet_wife.jpg
+A paper-craft character sheet of THE WIFE, about 35: tired but attractive, hair in a messy bun, fluffy pink bathrobe over home clothes, house slippers, sharp sarcastic eyes. Show 5 versions in a row: 1) arms crossed, one eyebrow raised; 2) gripping a dinner plate through clenched teeth, red cheeks; 3) sly smirk, glancing to the side; 4) deadpan serious face; 5) soft surprised almost-moved smile. ONLY the wife on the sheet, no other characters. + STYLE
+
+3) petya_sheet_mom.jpg
+A paper-craft character sheet of GALINA PETROVNA, Petya's mother, about 65: short stout old woman, tight grey perm, big round glasses, floral house dress, knitted cardigan, apron, always carrying a cooking pot or a spoon. Show 5 versions in a row: 1) adoring melting smile, hands clasped; 2) feeding with a spoon, lips pursed lovingly; 3) squinting with a suspicious hissing face, lips pressed thin; 4) furious, shouting, holding a mop like a weapon; 5) tears of happiness, handkerchief. ONLY Galina Petrovna on the sheet, no other characters. + STYLE
+
+4) petya_sheet_oleg.jpg
+A paper-craft character sheet of OLEG, the neighbour, about 40: tall, fit, confident, neat short hair, short beard, tight white T-shirt, jeans, tool belt, usually holding a power drill. Show 5 versions in a row: 1) confident grin, drill on the shoulder; 2) happily eating a cutlet with a fork; 3) sly wink to the side; 4) offended pout, arms crossed; 5) innocent whistling face. ONLY Oleg on the sheet, no other characters. + STYLE
