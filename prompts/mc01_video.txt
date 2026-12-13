@@ -1,0 +1,28 @@
+mc01 — ВИДЕОКЛИПЫ (Grok Imagine), 8 кадров. Картинки уже лежат в Загрузках: scene_01.jpg … scene_08.jpg (используй ИХ как исходник: загрузи картинку в Grok Imagine и вставь промпт движения).
+Сохраняй видео в Загрузки с префиксом: mc01_scene_01.mp4 … mc01_scene_08.mp4. Для кадров 01, 03 и 08 сделай по 2 дубля: второй сохрани как mc01_scene_01b.mp4, mc01_scene_03b.mp4, mc01_scene_08b.mp4.
+Проверяй каждый клип: персонажи не меняют облик и стороны (игрок слева, Варден справа), у Вардена нет глаз, нет лишних фигур и текста. Если клип «поплыл» — перегенерируй.
+Если Grok упрётся в дневной лимит — остановись, напиши, какие клипы готовы, и продолжи завтра с того же места.
+
+=== mc01_scene_01.mp4 · из картинки scene_01.jpg · 2 ДУБЛЯ ===
+The Warden claws its way up out of the sculk floor and rises to full height, ear-horns pulsing cyan; a deep rumbling roar. Fast push-in toward its eyeless face. No dialogue. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_02.mp4 · из картинки scene_02.jpg ===
+Slow descending crane move over the silent ancient city, soul lanterns flicker, tiny paper dust falls from the cave ceiling. No dialogue, low ambient hum. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_03.mp4 · из картинки scene_03.jpg · 2 ДУБЛЯ ===
+The player sneaks forward step by step; the sculk sensor in the foreground twitches and pulses cyan at the vibration. Slow sideways tracking. No dialogue, tense quiet. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_04.mp4 · из картинки scene_04.jpg ===
+The Warden slowly leans closer and sniffs, its chest of souls pulses with a heartbeat glow; the tiny player holds perfectly still. Very slow push-in. No dialogue, heavy heartbeat sound. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_05.mp4 · из картинки scene_05.jpg ===
+The sculk shrieker opens and screams; a cyan ring ripples outward toward the camera, everything shakes slightly. No dialogue. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_06.mp4 · из картинки scene_06.jpg ===
+Slow tilt up the giant dark portal-like frame; faint cyan particles drift inside it as if something breathes on the other side. No dialogue, low eerie drone. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_07.mp4 · из картинки scene_07.jpg ===
+The hooded builders place the last dark block and step back as the cyan light inside dims and goes out. Slow push-in. No dialogue. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
+
+=== mc01_scene_08.mp4 · из картинки scene_08.jpg · 2 ДУБЛЯ ===
+The player sprints toward the camera and out of frame; behind him the Warden lets out a roar and a cyan sonic-boom ring blasts forward. Camera shakes. No dialogue. Keep the paper-craft diorama look and every character exactly as in the image (no morphing, no new characters, paper texture and glued cube seams stay visible), smooth cinematic camera motion, sharp focus, no flicker, no music, no subtitles, no text.
