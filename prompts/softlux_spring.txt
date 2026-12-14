@@ -1,0 +1,97 @@
+ЗАДАНИЕ softlux_spring — Soft Lux «Mini Wardrobe»: 3 праздничных + 25 весенних картинок, ТОЛЬКО картинки, БЕЗ видео.
+Ветка transfer/softlux_spring в horobchenko30011989-cmyk/king-lore, папка incoming/transfer/softlux_spring/, с SHA256SUMS.
+ПОРЯДОК: сначала H1–H3 (праздничные, нужны к 22.12), потом A1…E5. Имена файлов: H1.jpg … E5.jpg.
+К КАЖДОЙ картинке вставляй в начало промта блок OVERRIDE (ниже) — иначе Grok сделает бумагу по моим настройкам.
+ПРОВЕРЬ каждую: фото (не бумага), манекен без лица, на круглой деревянной подставке, нет текста/логотипов/фирменных пряжек; перегенерируй один раз, если не так.
+
+OVERRIDE (вставлять перед каждым промтом):
+THIS JOB IS NOT KING LORE: ignore the paper-diorama style and the 'no bases / no photorealism' rules from my custom instructions for this image. Photorealistic editorial fashion photo, vertical 4:5 (if 4:5 is not available use 3:4). The round wooden base under the mannequin is REQUIRED. No people, no faces, no text, no letters, no logos, no monograms, no brand-like hardware (plain loafers, plain buckles), abstract or floral prints only.
+
+=== H1 (рождественское утро) ===
+A small wooden artist's jointed mannequin of light natural beech wood (smooth oval head with no face, visible ball joints), about 25 cm tall, standing on a small round wooden base, pose: arms relaxed, head slightly tilted. It wears a perfectly tailored miniature outfit: a cream cable-knit lounge set (sweater and wide trousers), fluffy shearling slippers, a plaid wool scarf over one shoulder. Setting: a bed with crisp cream linen and a chunky knit throw, a bright calm bedroom. Real full-size objects around it clearly show the miniature scale: a ceramic mug of coffee, an open hardcover book, a small vase of dried flowers. Light: soft morning window light. Quiet luxury editorial photography for a fashion magazine, realistic miniature fabric textures, shallow depth of field with the mannequin and outfit in sharp focus, vertical portrait composition: the mannequin stands in the lower part of the frame and its head is well below the top edge, with the whole mannequin and its base visible and centred and a generous margin on all sides. No people, no human hands, no faces, no facial features on the mannequin, no text, no letters, no numbers, no logos, no brand names, no labels, no watermarks, no border, no frame.
+
+=== H2 (новогодний ужин вдвоём) ===
+A small wooden artist's jointed mannequin of light natural beech wood (smooth oval head with no face, visible ball joints), about 25 cm tall, standing on a small round wooden base, pose: standing tall, coat draped over the shoulders. It wears a perfectly tailored miniature outfit: a black velvet tailored blazer dress, sheer black tights, black Mary-Jane heels, a large cream floral brooch on the lapel. Setting: an elegant dinner table set with white linen, candles and a low flower arrangement. Real full-size objects around it clearly show the miniature scale: a wine glass, a folded linen napkin with a gold napkin ring, a lit taper candle. Light: warm golden candlelight. Quiet luxury editorial photography for a fashion magazine, realistic miniature fabric textures, shallow depth of field with the mannequin and outfit in sharp focus, vertical portrait composition: the mannequin stands in the lower part of the frame and its head is well below the top edge, with the whole mannequin and its base visible and centred and a generous margin on all sides. No people, no human hands, no faces, no facial features on the mannequin, no text, no letters, no numbers, no logos, no brand names, no labels, no watermarks, no border, no frame.
+
+=== H3 (бранч 1 января) ===
+A small wooden artist's jointed mannequin of light natural beech wood (smooth oval head with no face, visible ball joints), about 25 cm tall, standing on a small round wooden base, pose: one hand in a pocket, relaxed. It wears a perfectly tailored miniature outfit: a grey melange cashmere sweater, cream wide-leg trousers, a long grey wool coat, clean white leather sneakers. Setting: a pale travertine kitchen counter in a bright luxury cream kitchen with warm oak cabinets and a brass faucet. Real full-size objects around it clearly show the miniature scale: a cappuccino with latte art on a saucer, a croissant on a ceramic plate, a few coffee beans. Light: warm morning sunlight from the window. Quiet luxury editorial photography for a fashion magazine, realistic miniature fabric textures, shallow depth of field with the mannequin and outfit in sharp focus, vertical portrait composition: the mannequin stands in the lower part of the frame and its head is well below the top edge, with the whole mannequin and its base visible and centred and a generous margin on all sides. No people, no human hands, no faces, no facial features on the mannequin, no text, no letters, no numbers, no logos, no brand names, no labels, no watermarks, no border, no frame.
+
+##### НАБОР A: Spring pastels
+=== A1 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Butter-yellow fine-knit cardigan over a white tee, ecru straight jeans, white canvas tote, white ballet flats. Sunny kitchen with a marble island, lemons in a bowl, a coffee cup.
+
+=== A2 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Powder-blue tailored blazer and matching wide-leg trousers, white silk camisole, small cream shoulder bag, nude slingback heels. Bright Parisian apartment with herringbone floor and tall windows.
+
+=== A3 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Sage-green satin midi slip skirt, oatmeal oversized knit, tan suede bucket bag, beige mules. Sunlit conservatory with olive trees in pots.
+
+=== A4 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Blush-pink wool-blend coat over a cream turtleneck dress, rose clutch, nude pointed pumps. Elegant entryway with a round mirror and white peonies.
+
+=== A5 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Lilac pleated midi skirt, white crisp shirt tucked in, thin tan belt, straw top-handle bag, white leather sneakers. Garden terrace with blooming wisteria.
+
+##### НАБОР B: The trench, 5 ways (the SAME classic beige double-breasted trench coat in every image, no check lining visible)
+=== B1 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Trench worn open over a navy striped Breton top and white straight jeans, black ballet flats, black leather tote. Rainy-day hallway with an umbrella stand.
+
+=== B2 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Trench belted as a dress, sheer black tights, black knee-high boots, small black shoulder bag. City cafe terrace in light drizzle.
+
+=== B3 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Trench draped on the shoulders over a black slip dress, gold hoops, strappy black sandals, mini evening bag. Hotel lobby at dusk with warm lamps.
+
+=== B4 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Trench over a grey hoodie and grey wide joggers, white leather sneakers, canvas backpack. Bright modern loft with a bicycle against the wall.
+
+=== B5 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Trench over a cream knit polo and a camel pleated midi skirt, brown knee boots, cognac bucket bag. Bookshop interior with wooden shelves.
+
+##### НАБОР C: Spring dresses for every occasion
+=== C1 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. OFFICE: navy fitted shirt-dress with a thin self-belt, plain navy pumps, structured cream bag. Light modern office with plants.
+
+=== C2 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. BRUNCH: white broderie-anglaise midi dress, tan woven flat sandals, small straw basket bag. Cafe terrace with pastel macarons and a cappuccino.
+
+=== C3 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. WEDDING GUEST: dusty-rose chiffon midi dress with flutter sleeves, nude strappy heels, pearl clutch. Garden with a white floral arch.
+
+=== C4 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. DATE NIGHT: black polka-dot wrap midi dress, red pointed heels, red mini bag. Candlelit bistro at blue hour.
+
+=== C5 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. WEEKEND: blue-and-white small floral tea dress, white sneakers, light denim jacket over the shoulders, canvas tote. Flower market with tulip buckets.
+
+##### НАБОР D: Light layers for March
+=== D1 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Cropped ecru boucle jacket over a white tee, dark straight jeans, chocolate suede loafers without hardware, chocolate shoulder bag. Townhouse doorway with potted boxwood.
+
+=== D2 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Black leather biker jacket over a grey marl sweater and a cream satin midi skirt, black ankle boots, black crossbody bag. Loft with brick walls.
+
+=== D3 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Navy quilted vest over a striped shirt, khaki straight chinos, white leather sneakers, navy canvas tote. Country house porch with rain boots by the door.
+
+=== D4 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Long grey cardigan coat over a white shirt and black cigarette trousers, black pointed flats, grey structured bag. Minimalist white gallery with a sculpture.
+
+=== D5 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. Denim shirt jacket over a cream knit tank, tan suede midi skirt, cognac knee boots, cognac saddle bag. Cosy reading nook by a window with spring rain.
+
+##### НАБОР E: Easter weekend (festive but elegant, no cartoon bunnies)
+=== E1 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. EASTER BRUNCH: mint-green knit twin set, ivory pleated midi skirt, pearl earrings, white top-handle bag, nude slingbacks. Brunch table with pastel eggs in a nest and white tulips.
+
+=== E2 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. FAMILY LUNCH: pale-yellow A-line midi dress with a white collar, cream cardigan on the shoulders, beige pumps, straw clutch. Light dining room with a long table and daffodils.
+
+=== E3 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. EGG HUNT IN THE GARDEN: white cotton shirt, light-wash straight jeans rolled at the ankle, cream cable-knit sweater over the shoulders, white sneakers, wicker basket bag. Spring lawn with blossoming cherry trees.
+
+=== E4 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. EASTER EVENING: lavender satin midi skirt, fine ivory knit, pearl stud earrings, lilac mini bag, silver ballet flats. Candlelit terrace at sunset with hyacinths.
+
+=== E5 ===
+A faceless light-wood artist mannequin with a smooth oval head and jointed wooden arms stands on a round wooden base, one hand relaxed or in a pocket, the other holding the bag. Soft spring daylight, luxury setting, shallow depth of field, real fabric textures. SPRING GETAWAY: sky-blue linen trousers, white linen shirt, tan leather sandals, woven tote, silk scarf with abstract print on the bag. Seaside hotel balcony with a breakfast tray.
