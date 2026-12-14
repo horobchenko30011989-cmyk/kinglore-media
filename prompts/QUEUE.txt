@@ -17,6 +17,7 @@
 ЗАДАНИЯ:
 0. ПЕРВЫМ (решение владельца 13.12): petya_sheets — сериал «СКУФ», 4 листа персонажей, только картинки 16:9, без видео — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya_sheets.txt  · ветка transfer/petya_sheets. Если сейчас идёт pw07 — сначала доделай pw07, потом petya_sheets, потом pw08.
 0б. СРАЗУ ПОСЛЕ petya_sheets (решение владельца 13.12): petya01 — пилот «СКУФ», 13 кадров 9:16 + видео, к кадрам прикладывай листы из transfer/petya_sheets — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya01_pilot.txt  · ветка transfer/petya01
+0в. softlux_paper01 (владелец 14.12) — 1 картинка 4:5 для Soft Lux, 2 варианта — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/softlux_paper01.txt  · ветка transfer/softlux_paper01
 1. mc01video (только HD-версии видео 01, 02, 05, 08) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc01_video.txt  · ветка transfer/mc01video
 2. mc02 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc02_herobrine.txt
 3. d01 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/d01_sanctuary.txt

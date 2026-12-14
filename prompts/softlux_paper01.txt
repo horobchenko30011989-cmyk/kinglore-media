@@ -1,0 +1,6 @@
+ЗАДАНИЕ softlux_paper01 — Soft Lux, тест «бумажный гардероб», 1 картинка 4:5, БЕЗ видео.
+Файл: softlux_paper01.jpg (сделай 2 варианта: softlux_paper01_a.jpg, softlux_paper01_b.jpg).
+Ветка transfer/softlux_paper01 в horobchenko30011989-cmyk/king-lore, папка incoming/transfer/softlux_paper01/, с SHA256SUMS.
+Проверь: вещи из бумаги (не настоящая ткань, не 3D), циферблат пустой, нет текста, сверху пустое место.
+
+Handcrafted papercraft miniature fashion flat lay on cream linen paper, photographed from above with a real macro camera: a tiny camel wool coat folded from textured camel card, a cream knit sweater made of embossed ribbed paper, black tailored trousers of matte black card, beige paper loafers, a small gold foil watch with a blank dial. Every item is a small handmade paper model, clearly folded and cut from paper, with visible paper grain, soft crisp folds and slightly uneven hand-cut edges. Quiet luxury aesthetic, warm neutral palette of cream, beige, camel, ivory and soft gold, soft natural window light, gentle drop shadows, shallow depth of field, elegant minimal composition with calm empty space in the upper third, vertical 4:5, high resolution. NOT a 3D render: no CGI, no glossy plastic, no real fabric. No people, no faces, no text, no letters, no numbers, no logos, no brand names, no watermarks, no border, no frame.
