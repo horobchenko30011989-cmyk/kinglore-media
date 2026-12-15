@@ -1,0 +1,46 @@
+EPISODE 2 of the paper theatre film, "A Stolen Name". 8 images.
+
+Generate images 1-4 now, all four in this one reply, one after another. Then stop and wait for my "next" and generate the rest. Do not ask questions.
+Output: SEPARATE vertical images, 2:3, full size. Never a collage, grid, panels or zip.
+
+REFERENCES: use the character sheets and frames already made in this chat. Sheets needed: Blot, the town sheet (Timmel, baker's wife).
+
+WORLD (same as every image in this chat)
+- A huge old book in cracked dark brown leather lies open in the MIDDLE on a worn dark wooden desk, both covers flat. A small paper theatre stage rises from the centre of the spread: layered crumpled paper in slate grey, charcoal and deep blue, cut-paper medieval town with tiny warm windows, pale paper moon, two paper pillars with an arch. Never white, never glowing.
+- Figures on the stage are tiny handcrafted figures of layered crumpled paper with mask-like faces: visible fibres, cut edges, folds. No skin, no flesh, no plastic, no smooth cartoon faces. Adult proportions. This is dark fantasy for adults: serious faces, nothing cute, nothing funny.
+- The gnome and his tools are REAL and giant next to the stage. The gnome: large pointed ears, big thick white moustache curled at the ends, long white-grey beard, round glasses low on the nose, soft floppy dark red beret, dark green coat with a small brass gear brooch. His hand always has the dark green sleeve and enters from the RIGHT side of the frame. The quill is a plain WHITE goose feather with a wet black tip. Faceted octagonal glass ink well with a brass hinged lid. Old scissors. Oil lamp on the left. Tall arched window with a diamond lattice.
+- "A glowing strip" = a thin strip of soft warm light lying across a figure's chest, with no readable letters.
+- A black stroke from the quill is always ONE straight thick wet line.
+- Light: cold blue moonlight on the stage, warm lamp glow on the desk only.
+- Cinematic dark fantasy film frame: anamorphic 35mm look, haze, rim light, deep shadows, shallow depth of field. Photographed like a real tabletop miniature.
+
+SHOT TYPES
+- WIDE: the desk, the open book, the small stage on it, real props around. The stage takes about one third of the frame.
+- INSIDE: camera down on the paper floor at the height of the figures; the desk is only a soft warm blur far behind the backdrop. NO gnome, NO hands unless I ask.
+- TOP-DOWN: almost straight from above, the gnome's own point of view down at the book and the stage.
+- CLOSE-UP: a face or hands fill the frame, paper texture visible.
+
+CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; no blood; no sparkles or magic beams; no characters I did not ask for.
+
+CHARACTERS IN THIS EPISODE
+- BLOT: pure matte black paper girl, glowing white eyes without pupils, red scarf, hood, paper-textured mask-like face. Nothing glows on her, no strip on her chest.
+- TIMMEL (sheet 4, figure 1): young town guard, grey-brown paper, simple helmet, short cloak, spear, a glowing strip across his chest.
+- THE BAKER'S WIFE (sheet 4, figure 3): middle-aged paper woman, flour-white apron over a dark dress, headscarf, worn mask-like paper face.
+
+IMAGE 1 — CLOSE-UP, INSIDE. Blot holds both hands up in front of her face. Her fingertips are fading from black to pale ash grey, like ink drying out. Her white eyes are wide. Dark street behind her, out of focus.
+
+IMAGE 2 — INSIDE. Blot on the left, Timmel the guard on the right, standing stiff at his post, looking straight ahead, noticing nothing. Blot is tearing the glowing strip off his chest with one hand and pressing its other end to her own chest.
+
+IMAGE 3 — INSIDE. The open doorway of a paper bakery, warm light inside. The baker's wife embraces Blot tightly, eyes closed. The glowing strip now lies on Blot's chest. Blot's arms hang awkwardly, her eyes wide: nobody has ever held her.
+
+IMAGE 4 — INSIDE. Blot in the foreground on the left, turned back over her shoulder, one arm stretched out, mouth open in a shout. The glowing strip is sliding off her chest and falling. Far behind her Timmel walks away into the fog, his colour draining: half of him already pure white.
+
+IMAGE 5 — INSIDE. The bakery room. The baker's wife sits bent forward, both hands over her face, weeping. On the wall behind her hangs a small framed paper family portrait: mother, father and son in a guard helmet.
+
+IMAGE 6 — INSIDE, close on the wall. The giant white goose quill tip enters from the top right and has drawn ONE straight thick wet black stroke across the family portrait, right through the son. In the foreground the mother has lowered her hands: her face is calm and empty, her eyes dry.
+
+IMAGE 7 — TOP-DOWN, the gnome's point of view. Blot stands alone in the empty paper street, tiny on the stage, her face lifted straight up, looking directly into the camera, furious, mouth open in a shout, fists clenched.
+
+IMAGE 8 — WIDE, low angle from the desk looking up. The gnome recoils from the book, leaning back, both hands lifted off the desk, eyes wide behind his glasses. In the foreground the glass ink well: the ink level is visibly lower, about two thirds full. On the stage tiny Blot looks up at him.
+
+File names: gt02_v2_scene_01 … gt02_v2_scene_08.

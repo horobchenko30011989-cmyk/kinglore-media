@@ -1,0 +1,47 @@
+EPISODE 4 of the paper theatre film, "The Wash". 8 images.
+
+Generate images 1-4 now, all four in this one reply, one after another. Then stop and wait for my "next" and generate the rest. Do not ask questions.
+Output: SEPARATE vertical images, 2:3, full size. Never a collage, grid, panels or zip.
+
+REFERENCES: use the character sheets and frames already made in this chat. Sheets needed: Blot, Sir Origan.
+
+WORLD (same as every image in this chat)
+- A huge old book in cracked dark brown leather lies open in the MIDDLE on a worn dark wooden desk, both covers flat. A small paper theatre stage rises from the centre of the spread: layered crumpled paper in slate grey, charcoal and deep blue, cut-paper medieval town with tiny warm windows, pale paper moon, two paper pillars with an arch. Never white, never glowing.
+- Figures on the stage are tiny handcrafted figures of layered crumpled paper with mask-like faces: visible fibres, cut edges, folds. No skin, no flesh, no plastic, no smooth cartoon faces. Adult proportions. This is dark fantasy for adults: serious faces, nothing cute, nothing funny.
+- The gnome and his tools are REAL and giant next to the stage. The gnome: large pointed ears, big thick white moustache curled at the ends, long white-grey beard, round glasses low on the nose, soft floppy dark red beret, dark green coat with a small brass gear brooch. His hand always has the dark green sleeve and enters from the RIGHT side of the frame. The quill is a plain WHITE goose feather with a wet black tip. Faceted octagonal glass ink well with a brass hinged lid. Old scissors. Oil lamp on the left. Tall arched window with a diamond lattice.
+- "A glowing strip" = a thin strip of soft warm light lying across a figure's chest, with no readable letters.
+- A black stroke from the quill is always ONE straight thick wet line.
+- Light: cold blue moonlight on the stage, warm lamp glow on the desk only. In this episode RAIN is allowed: thin streaks of thin grey watery ink falling from an ink-stain cloud, only above the stage.
+- Cinematic dark fantasy film frame: anamorphic 35mm look, haze, rim light, deep shadows, shallow depth of field. Photographed like a real tabletop miniature.
+
+SHOT TYPES
+- WIDE: the desk, the open book, the small stage on it, real props around. The stage takes about one third of the frame.
+- INSIDE: camera down on the paper floor at the height of the figures; the desk is only a soft warm blur far behind the backdrop. NO gnome, NO hands unless I ask.
+- TOP-DOWN: almost straight from above, the gnome's own point of view down at the book and the stage.
+- CLOSE-UP: a face or hands fill the frame, paper texture visible.
+
+CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; no blood; no sparkles or magic beams; no characters I did not ask for (rain of grey ink is allowed in this episode).
+
+CHARACTERS IN THIS EPISODE
+- BLOT: pure matte black paper girl, glowing white eyes without pupils, red scarf, hood, paper-textured mask-like face. Nothing glows on her, no strip on her chest.
+- SIR ORIGAN (sheet 1): tall knight folded like origami from pale silver-white paper with dull gold edges, deep blue tabard, open helmet with a folded crest, tired honest face with a grey moustache. Serious, not a caricature.
+- CREASE (sheet 1, figure 4): the same knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
+- THE ENVELOPE (sheet 1, figures 3 and 5): the knight folded into a large sealed paper envelope with a dull gold wax seal, about as big as Blot's torso.
+
+IMAGE 1 — WIDE. Above the small stage hangs a cloud that looks like a spreading stain of grey-black wet ink soaking through paper. Tiny paper townsfolk run for the doorways and press themselves under the eaves. The first grey streaks are falling.
+
+IMAGE 2 — TOP-DOWN, the gnome's point of view. His hand with the white quill, entering from the bottom right, is drawing a small dark ink cloud directly above ONE tiny black figure standing alone in the middle of the empty square: Blot. The rest of the stage is dry.
+
+IMAGE 3 — INSIDE, low angle. The envelope is unfolding above Blot like a roof: half envelope, half knight, his arms spread wide over her as a shield. Streaks of grey ink rain hit his back. Blot crouches underneath, looking up at him.
+
+IMAGE 4 — WIDE. The rain pours on the knight: his blue crest and the glowing strip are running off him in grey streams onto the paper floor. Behind the stage the gnome has jumped to his feet, one hand thrown forward as if to stop it, mouth open, alarmed.
+
+IMAGE 5 — CLOSE-UP, INSIDE. The knight after the rain: armour washed pale and blank, no crest, no strip. He stares at his own open hands with empty lost eyes. Grey drops hang from the edge of his helmet.
+
+IMAGE 6 — CLOSE-UP, INSIDE. Blot holds the knight's face in both her black paper hands and looks straight into his eyes. On his chest plate her finger has left ONE black ink fingerprint mark, still wet.
+
+IMAGE 7 — WIDE, low angle from the desk. The gnome leans over the stage and looks down at the tiny black mark on the tiny knight. His white quill is lowered, hanging loose in his fingers. His face is quiet and uneasy.
+
+IMAGE 8 — INSIDE. Heavy ink rain beats down on Blot, standing with her face lifted and her arms slightly open. The grey water runs off her matte black paper and leaves her exactly as she was. Behind her Crease, with the black mark on his chest, stares at her.
+
+File names: gt04_v2_scene_01 … gt04_v2_scene_08.

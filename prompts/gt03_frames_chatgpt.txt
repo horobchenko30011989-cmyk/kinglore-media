@@ -1,0 +1,48 @@
+EPISODE 3 of the paper theatre film, "The Envelope Knight". 8 images.
+
+Generate images 1-4 now, all four in this one reply, one after another. Then stop and wait for my "next" and generate the rest. Do not ask questions.
+Output: SEPARATE vertical images, 2:3, full size. Never a collage, grid, panels or zip.
+
+REFERENCES: use the character sheets and frames already made in this chat. Sheets needed: Blot, Sir Origan, King Glyph, the town sheet (the Blank).
+
+WORLD (same as every image in this chat)
+- A huge old book in cracked dark brown leather lies open in the MIDDLE on a worn dark wooden desk, both covers flat. A small paper theatre stage rises from the centre of the spread: layered crumpled paper in slate grey, charcoal and deep blue, cut-paper medieval town with tiny warm windows, pale paper moon, two paper pillars with an arch. Never white, never glowing.
+- Figures on the stage are tiny handcrafted figures of layered crumpled paper with mask-like faces: visible fibres, cut edges, folds. No skin, no flesh, no plastic, no smooth cartoon faces. Adult proportions. This is dark fantasy for adults: serious faces, nothing cute, nothing funny.
+- The gnome and his tools are REAL and giant next to the stage. The gnome: large pointed ears, big thick white moustache curled at the ends, long white-grey beard, round glasses low on the nose, soft floppy dark red beret, dark green coat with a small brass gear brooch. His hand always has the dark green sleeve and enters from the RIGHT side of the frame. The quill is a plain WHITE goose feather with a wet black tip. Faceted octagonal glass ink well with a brass hinged lid. Old scissors. Oil lamp on the left. Tall arched window with a diamond lattice.
+- "A glowing strip" = a thin strip of soft warm light lying across a figure's chest, with no readable letters.
+- A black stroke from the quill is always ONE straight thick wet line.
+- Light: cold blue moonlight on the stage, warm lamp glow on the desk only.
+- Cinematic dark fantasy film frame: anamorphic 35mm look, haze, rim light, deep shadows, shallow depth of field. Photographed like a real tabletop miniature.
+
+SHOT TYPES
+- WIDE: the desk, the open book, the small stage on it, real props around. The stage takes about one third of the frame.
+- INSIDE: camera down on the paper floor at the height of the figures; the desk is only a soft warm blur far behind the backdrop. NO gnome, NO hands unless I ask.
+- TOP-DOWN: almost straight from above, the gnome's own point of view down at the book and the stage.
+- CLOSE-UP: a face or hands fill the frame, paper texture visible.
+
+CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; no blood; no sparkles or magic beams; no characters I did not ask for.
+
+CHARACTERS IN THIS EPISODE
+- BLOT: pure matte black paper girl, glowing white eyes without pupils, red scarf, hood, paper-textured mask-like face. Nothing glows on her, no strip on her chest.
+- SIR ORIGAN (sheet 1): tall knight folded like origami from pale silver-white paper with dull gold edges, deep blue tabard, open helmet with a folded crest, tired honest face with a grey moustache. Serious, not a caricature.
+- THE ENVELOPE (sheet 1, figures 3 and 5): the knight folded into a large sealed paper envelope with a dull gold wax seal, about as big as Blot's torso.
+- KING GLYPH, the Crossed-Out: tall, gold crown with plain sharp spikes, grey paper face with beard, torn plain red cloak, pale grey paper robe-armour, ONE thick black ink stroke from shoulder to hip that half erases his face.
+- THE BLANK (sheet 4, figure 5): pure white faceless paper townsfolk and soldiers, slightly water-warped, arms hanging.
+
+IMAGE 1 — WIDE. The gnome's hand with the white quill touches the paper floor of the stage right next to the tiny knight Sir Origan, as if finishing a written line. A new glowing strip flares up on the knight's chest. The gnome's face is not in the frame.
+
+IMAGE 2 — INSIDE, low angle. Sir Origan on the right blocks the street: chin up, one arm stretched out with an open palm, the other on his sword hilt, the strip glowing on his chest. Blot on the left, small, seen from behind in three-quarter view, looking up at him.
+
+IMAGE 3 — INSIDE. Thick cold fog. Out of it come the Blank: rows and rows of pure white faceless paper figures walking straight towards the camera, the front row sharp, the rest fading into the fog. No other characters.
+
+IMAGE 4 — INSIDE. Behind the white ranks, tall above them, stands King Glyph with the black stroke across his body. One hand is raised gently, palm down, like a blessing. He is calm. White faceless heads in the foreground, out of focus.
+
+IMAGE 5 — INSIDE. Sir Origan, terrified, is folding up: his armour plates bend inwards and close around Blot like an envelope around a letter. Caught half way: paper flaps closing over her, only her white eyes and the end of the red scarf still visible between the folds.
+
+IMAGE 6 — INSIDE, very low angle on the paper floor. A large sealed paper envelope with a dull gold wax seal lies on the street. White faceless figures walk past it on both sides; we see mostly their legs and hanging hands. None of them looks at the envelope.
+
+IMAGE 7 — INSIDE. The fog is empty again. Blot walks away from the camera to the left, annoyed, carrying the big sealed envelope tucked under her arm. She glances back over her shoulder.
+
+IMAGE 8 — WIDE, close on the desk. The gnome's hand dips the white quill into the octagonal ink well. On the stage behind, one grey drop has landed on a paper roof: a dark wet spot spreading on it. High above the stage a first small grey stain hangs in the air like the start of a cloud. No face.
+
+File names: gt03_v2_scene_01 … gt03_v2_scene_08.
