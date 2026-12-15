@@ -12,13 +12,13 @@
 - Если на картинке больше фигур, чем написано в задании, — перегенерируй картинку до видео.
 - Закончил задание — сразу бери следующее, не спрашивая.
 
-!!! ПАУЗА ДО 19.12.2026 (владелец, 13.12): Grok недоступен до 19.12. Новых генераций не начинай. 19.12 эта строка будет снята — тогда продолжай очередь: softlux_spring ТОЛЬКО H1–H3, потом petya_sheets, потом petya01, потом softlux_spring A1–E5, потом pw09. ПЕРЕД КАЖДЫМ НОВЫМ ЗАДАНИЕМ перечитывай этот файл заново.
+!!! ПАУЗА ДО 19.12.2026 (владелец, 13.12): Grok недоступен до 19.12. Новых генераций не начинай. 19.12 эта строка будет снята — тогда продолжай очередь: softlux_spring ТОЛЬКО H1–H3, потом softlux_spring A1–E5, потом pw09. Сериал «СКУФ» (petya_sheets, petya01) ОТЛОЖЕН владельцем 15.12 — не делай, пока он не скажет. ПЕРЕД КАЖДЫМ НОВЫМ ЗАДАНИЕМ перечитывай этот файл заново.
 
 ЗАДАНИЯ:
 00. САМЫМ ПЕРВЫМ 19.12 (владелец, 14.12): softlux_spring — только H1, H2, H3 (3 праздничные картинки Soft Lux, без видео, нужны к 22.12) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/softlux_spring.txt · ветка transfer/softlux_spring (загрузи H1–H3 сразу, ветка ещё не «готова»)
-0. ПЕРВЫМ (решение владельца 13.12): petya_sheets — сериал «СКУФ», 4 листа персонажей, только картинки 16:9, без видео — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya_sheets.txt  · ветка transfer/petya_sheets. Если сейчас идёт pw07 — сначала доделай pw07, потом petya_sheets, потом pw08.
-0б. СРАЗУ ПОСЛЕ petya_sheets (решение владельца 13.12): petya01 — пилот «СКУФ», 13 кадров 9:16 + видео, к кадрам прикладывай листы из transfer/petya_sheets — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya01_pilot.txt  · ветка transfer/petya01
-0в. ПОСЛЕ petya01 (владелец, 14.12): softlux_spring — A1…E5 (25 картинок Soft Lux, без видео), тот же файл и та же ветка transfer/softlux_spring. Обязательно вставляй блок OVERRIDE из файла перед каждым промтом.
+ОТЛОЖЕНО владельцем 15.12.2026, НЕ ДЕЛАТЬ: 0. ПЕРВЫМ (решение владельца 13.12): petya_sheets — сериал «СКУФ», 4 листа персонажей, только картинки 16:9, без видео — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya_sheets.txt  · ветка transfer/petya_sheets. Если сейчас идёт pw07 — сначала доделай pw07, потом petya_sheets, потом pw08.
+ОТЛОЖЕНО владельцем 15.12.2026, НЕ ДЕЛАТЬ: 0б. СРАЗУ ПОСЛЕ petya_sheets (решение владельца 13.12): petya01 — пилот «СКУФ», 13 кадров 9:16 + видео, к кадрам прикладывай листы из transfer/petya_sheets — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/petya01_pilot.txt  · ветка transfer/petya01
+0в. СРАЗУ ПОСЛЕ H1–H3 (владелец, 14.12; порядок изменён 15.12): softlux_spring — A1…E5 (25 картинок Soft Lux, без видео), тот же файл и та же ветка transfer/softlux_spring. Обязательно вставляй блок OVERRIDE из файла перед каждым промтом.
 1. mc01video (только HD-версии видео 01, 02, 05, 08) — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc01_video.txt  · ветка transfer/mc01video
 2. mc02 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/mc02_herobrine.txt
 3. d01 — https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/d01_sanctuary.txt
