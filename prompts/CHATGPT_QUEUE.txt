@@ -15,7 +15,7 @@
 - Перед каждым новым заданием перечитай этот файл заново.
 
 ЗАДАНИЯ:
-1. НЕ НАЧИНАТЬ (ждём согласия владельца): gt01img — «Сказки старого гнома», серия 1, кадры 02–08 (7 картинок, вертикаль 2:3). Кадр 01 уже принят, его не делать.
+1. МОЖНО (согласие владельца получено 15.12.2026; только эти 7 картинок, видео в Grok по-прежнему ждёт отдельного согласия): gt01img — «Сказки старого гнома», серия 1, кадры 02–08 (7 картинок, вертикаль 2:3). Кадр 01 уже принят, его не делать.
    Промт: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/gt01_frames_chatgpt_v2.txt (вставь целиком; после кадра 01 в списке скажи «skip image 1, start from image 2»; после каждой картинки пиши «next»).
    Референсы по порядку: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt_ref_style.jpg · gt_ref_blot.jpg · gt_ref_glyph.jpg · gt_ref_gnome.jpg · gt_ref_book.jpg (та же папка), плюс принятый кадр 01 как образец: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_v2_scene_01.jpg
    Имена файлов: gt01_v2_scene_02.png … gt01_v2_scene_08.png · ветка transfer/gt01img
