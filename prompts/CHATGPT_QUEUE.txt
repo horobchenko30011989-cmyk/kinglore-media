@@ -15,8 +15,9 @@
 - Перед каждым новым заданием перечитай этот файл заново.
 
 ЗАДАНИЯ:
-1. МОЖНО (согласие владельца получено 15.12.2026; только эти 7 картинок, видео в Grok по-прежнему ждёт отдельного согласия): gt01img — «Сказки старого гнома», серия 1, кадры 02–08 (7 картинок, вертикаль 2:3). Кадр 01 уже принят, его не делать.
-   Промт: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/gt01_frames_chatgpt_v2.txt (вставь целиком; после кадра 01 в списке скажи «skip image 1, start from image 2»; после каждой картинки пиши «next»).
-   Референсы по порядку: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt_ref_style.jpg · gt_ref_blot.jpg · gt_ref_glyph.jpg · gt_ref_gnome.jpg · gt_ref_book.jpg (та же папка), плюс принятый кадр 01 как образец: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_v2_scene_01.jpg
-   Имена файлов: gt01_v2_scene_02.png … gt01_v2_scene_08.png · ветка transfer/gt01img
+1. МОЖНО (согласие владельца 15.12.2026; только картинки, видео в Grok ждёт отдельного согласия): gt01img — «Сказки старого гнома», серия 1, кадры 03–08 (6 картинок, вертикаль 2:3). Кадры 01 и 02 уже приняты, их не делать.
+   Промт: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/gt01_frames_chatgpt_v3.txt (вставь целиком; после каждой картинки пиши «next»).
+   Референсы — ДВА листа, их прикладывает владелец (ты прикладывать файлы не можешь): https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_refA_world.jpg и https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_refB_characters.jpg . Нет двух листов в чате — не генерируй, попроси владельца приложить.
+   Имена файлов: gt01_v2_scene_03.png … gt01_v2_scene_08.png · ветка transfer/gt01img
+   Если загрузить в GitHub не получается — не трать попытки: сохрани картинки в папку «Загрузки» и напиши владельцу «кадры NN готовы, лежат в Загрузках, перешлите их в штаб».
 2. НЕ НАЧИНАТЬ (ждём ответа владельца сессии Soft Lux): softlux_spring H1, H2, H3 — 3 праздничные картинки, нужны к 22.12. Промты: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/softlux_spring.txt (блок OVERRIDE перед каждым промтом) · ветка transfer/softlux_spring
