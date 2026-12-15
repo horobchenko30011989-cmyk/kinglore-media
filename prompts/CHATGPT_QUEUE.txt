@@ -16,4 +16,9 @@
 
 ЗАДАНИЯ:
 1. ГОТОВО 15.12.2026, НЕ ДЕЛАТЬ: gt01img — серия 1, все 8 кадров приняты штабом (владелец сделал их в ChatGPT и прислал в чат).
-2. НЕ НАЧИНАТЬ (ждём ответа владельца сессии Soft Lux): softlux_spring H1, H2, H3 — 3 праздничные картинки, нужны к 22.12. Промты: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/softlux_spring.txt (блок OVERRIDE перед каждым промтом) · ветка transfer/softlux_spring
+2. МОЖНО (владелец, 15.12.2026): gtsheets2 — 4 листа новых героев «Сказок старого гнома» для серий 2–10 (горизонталь 3:2): рыцарь Ориган/Сгиб, лис Эраль, демон Вексель, город и Чистые листы.
+   Где: в ТОМ ЖЕ чате ChatGPT, где уже сделаны кадры серии 1 (чат с бумажной сценой на книге) — там уже есть стиль и референсы, новые файлы прикладывать не надо. Если такого чата нет — попроси владельца приложить два листа: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_refA_world.jpg и https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_refB_characters.jpg .
+   Промт: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/gt_sheets_v2_chatgpt.txt (вставь целиком, одним сообщением).
+   Имена файлов по порядку: gt_sheet_origan_v2.png, gt_sheet_erall_v2.png, gt_sheet_vexel_v2.png, gt_sheet_town_v2.png · ветка transfer/gtsheets2
+   Не получается загрузить в GitHub — сохрани в «Загрузки» и напиши владельцу «4 листа готовы, лежат в Загрузках, перешлите их в штаб».
+3. НЕ НАЧИНАТЬ (ждём ответа владельца сессии Soft Lux): softlux_spring H1, H2, H3 — 3 праздничные картинки, нужны к 22.12. Промты: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/softlux_spring.txt (блок OVERRIDE перед каждым промтом) · ветка transfer/softlux_spring
