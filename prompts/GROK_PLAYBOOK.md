@@ -53,3 +53,10 @@ Base tail for every video prompt (make_pack adds it):
 1. Checksums, sizes (images 1008×1792, video 720×1280).
 2. Contact sheet of all frames: paper texture, number of figures, eyes, borders, text, geography, lore.
 3. Each clip at 1 frame per second: morphs, extra figures, hands and objects. Take b, a trim or a crop instead of a redo whenever possible.
+
+## Resource Manager (owner, 2026-12-15)
+- On 2026-12-13 the queue ran 13 jobs in one day (129 images + 134 clips delivered) and the weekly Grok limit was gone.
+- Grok now makes VIDEO ONLY, from images made and checked elsewhere (OpenAI). No images, sheets, scripts or prompts in Grok.
+- Read prompts/GROK_BUDGET.txt before every generation. Wrong date, STOP or unreadable = do nothing.
+- Daily cap = 12% of the weekly limit; 16% of the week stays in reserve. Count every launch, failed ones too.
+- Max 2 attempts per clip. Never loop until it works. Never redo a clip that is already on the branch.
