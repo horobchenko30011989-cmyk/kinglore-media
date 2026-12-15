@@ -10,6 +10,8 @@
 - В README каждой загрузки напиши строку: GROK: запусков N, принято M, отклонено K, неудачных F.
 - Сообщение Grok о лимите = немедленный стоп. Не жди и не пробуй снова в тот же день.
 
+!!! КАРТИНКИ В ChatGPT (владелец, 15.12): отдельная очередь https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/CHATGPT_QUEUE.txt . Она не зависит от паузы Grok и от GROK_BUDGET.txt, у неё свои правила в том файле.
+
 Правила:
 - КАЖДЫЙ ДЕНЬ перед началом работы прочитай свод правил https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/GROK_PLAYBOOK.md и применяй его. Если заметишь новую ошибку Grok или удачный приём — напиши владельцу одной строкой, я добавлю в свод.
 - Работаешь ТОЛЬКО ты (Claude в Chrome). Агента Haru и другие помощники Grok не запускай.
