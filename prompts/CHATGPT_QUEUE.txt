@@ -15,9 +15,5 @@
 - Перед каждым новым заданием перечитай этот файл заново.
 
 ЗАДАНИЯ:
-1. МОЖНО (согласие владельца 15.12.2026; только картинки, видео в Grok ждёт отдельного согласия): gt01img — «Сказки старого гнома», серия 1, кадры 03–08 (6 картинок, вертикаль 2:3). Кадры 01 и 02 уже приняты, их не делать.
-   Промт: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/gt01_frames_chatgpt_v3.txt (вставь целиком; после каждой картинки пиши «next»).
-   Референсы — ДВА листа, их прикладывает владелец (ты прикладывать файлы не можешь): https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_refA_world.jpg и https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/transfer/gt_src/gt01_refB_characters.jpg . Нет двух листов в чате — не генерируй, попроси владельца приложить.
-   Имена файлов: gt01_v2_scene_03.png … gt01_v2_scene_08.png · ветка transfer/gt01img
-   Если загрузить в GitHub не получается — не трать попытки: сохрани картинки в папку «Загрузки» и напиши владельцу «кадры NN готовы, лежат в Загрузках, перешлите их в штаб».
+1. ГОТОВО 15.12.2026, НЕ ДЕЛАТЬ: gt01img — серия 1, все 8 кадров приняты штабом (владелец сделал их в ChatGPT и прислал в чат).
 2. НЕ НАЧИНАТЬ (ждём ответа владельца сессии Soft Lux): softlux_spring H1, H2, H3 — 3 праздничные картинки, нужны к 22.12. Промты: https://raw.githubusercontent.com/horobchenko30011989-cmyk/kinglore-media/main/prompts/softlux_spring.txt (блок OVERRIDE перед каждым промтом) · ветка transfer/softlux_spring
