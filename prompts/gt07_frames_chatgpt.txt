@@ -3,7 +3,7 @@ EPISODE 7 of the paper theatre film, "The Debt". 8 images.
 Generate images 1-4 now, all four in this one reply, one after another. Then stop and wait for my "next" and generate the rest. Do not ask questions.
 Output: SEPARATE vertical images, 2:3, full size. Never a collage, grid, panels or zip.
 
-REFERENCES: use the character sheets and frames already made in this chat. Sheets needed: Blot, Sir Origan, Messer Vexel, the town sheet.
+REFERENCES: I attached five reference images: (A) Blot's character sheet, (B) the episode 4 close-up of Blot and the pale knight Crease, (C) the blue and gold envelope from episode 3, (D) the sheet with Messer Vexel, (E) the white faceless soldier from episode 5. Copy Blot from A and B, Crease from B, the envelope from C, Vexel from D, the white soldiers from E. Also use the character sheets and frames already made in this chat. Sheets needed: Blot, Sir Origan, Messer Vexel, the town sheet.
 
 WORLD (same as every image in this chat)
 - A huge old book in cracked dark brown leather lies open in the MIDDLE on a worn dark wooden desk, both covers flat. A small paper theatre stage rises from the centre of the spread: layered crumpled paper in slate grey, charcoal and deep blue, cut-paper medieval town with tiny warm windows, pale paper moon, two paper pillars with an arch. Never white, never glowing.
@@ -20,7 +20,7 @@ SHOT TYPES
 - TOP-DOWN: almost straight from above, the gnome's own point of view down at the book and the stage.
 - CLOSE-UP: a face or hands fill the frame, paper texture visible.
 
-CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; no blood; no sparkles or magic beams; no characters I did not ask for (paper flames, embers and smoke are allowed in this episode).
+CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; NO theatre curtains, no carved frame, no drapes anywhere; no blood; no sparkles or magic beams; no characters I did not ask for (paper flames, embers and smoke are allowed in this episode).
 
 CONTINUITY (most important)
 - A character looks the same in every image of this episode: same face, helmet, clothes, height. Once you draw someone, copy that look in the next images.
@@ -28,11 +28,11 @@ CONTINUITY (most important)
 - Paper only: crumpled layered paper with visible fibres and folds. Never smooth, never plastic, never anime or chibi, no big heads.
 
 CHARACTERS IN THIS EPISODE
-- BLOT: exactly the Blot of her character sheet in this chat. Tall slim adult paper girl, about 7 heads tall, never chibi. Face of pure matte BLACK paper, not grey. Long POINTED EARS showing through her long black paper hair, hood, two glowing white eyes without pupils, mouth a simple dark cut. Red scarf, torn black cloak whose lower edge drips like ink, belt with TWO small daggers. No writing on her body, nothing glows on her, no strip on her chest.
-- CREASE (sheet 1, figure 4): the same knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
-- THE ENVELOPE: exactly the envelope of the episode 3 image where it lies on the street. Thick crumpled paper in pale grey and deep blue with dull gold stripes and one dull gold wax seal, bulky, about as big as Blot's torso. Never plain white, never flat.
-- MESSER VEXEL (sheet 3): thin stooped demon moneylender, face and hands of dusty VIOLET-GREY PAPER (not flesh), small curled ram horns, half-moon brass glasses, thin polite smile, dark crimson paper robe, chain of paper keys, a huge old leather ledger.
-- THE BLANK: exactly the white crowd of the episode 3 images. Pale grey-white paper townsfolk and soldiers, slightly water-warped, faces are blank paper masks with two empty dark eye holes and NO mouth, arms hanging.
+- BLOT: exactly the Blot of references A and B: soft crumpled layered matte black paper with visible fibres, natural rounded face, round eyes, hair of thin torn paper strips. NOT flat, NOT angular, NOT anime. Tall slim adult paper girl, about 7 heads tall, never chibi. Face of pure matte BLACK paper, not grey. Long POINTED EARS showing through her long black paper hair, hood, two glowing white eyes without pupils, mouth a simple dark cut. Red scarf, torn black cloak whose lower edge drips like ink, belt with TWO small daggers. No writing on her body, nothing glows on her, no strip on her chest.
+- CREASE: exactly the pale knight of reference B (open helmet, face with grey moustache, never a closed visor). He is the knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
+- THE ENVELOPE: exactly the envelope of reference C. Thick crumpled paper in pale grey and deep blue with dull gold stripes and one dull gold wax seal, bulky, about as big as Blot's torso. Never plain white, never flat.
+- MESSER VEXEL (reference D): thin stooped demon moneylender, face and hands of dusty VIOLET-GREY PAPER (not flesh), small curled ram horns, half-moon brass glasses, thin polite smile, dark crimson paper robe, chain of paper keys, a huge old leather ledger.
+- THE BLANK: exactly like the white soldier of reference E. Pale grey-white paper townsfolk and soldiers, slightly water-warped, faces are blank paper masks with two empty dark eye holes and NO mouth, arms hanging.
 
 LOCKS: these things must be identical between the named images
 - Images 1, 2, 4, 5 and 7 are the same town square; image 8 is the same square after the fire.
