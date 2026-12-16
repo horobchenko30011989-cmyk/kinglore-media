@@ -20,7 +20,7 @@ SHOT TYPES
 - TOP-DOWN: almost straight from above, the gnome's own point of view down at the book and the stage.
 - CLOSE-UP: a face or hands fill the frame, paper texture visible.
 
-CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; no blood; no sparkles or magic beams; no characters I did not ask for.
+CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; NO theatre curtains, no carved frame, no drapes anywhere; no blood; no sparkles or magic beams; no characters I did not ask for.
 
 CONTINUITY (most important)
 - A character looks the same in every image of this episode: same face, helmet, clothes, height. Once you draw someone, copy that look in the next images.
@@ -29,15 +29,16 @@ CONTINUITY (most important)
 
 CHARACTERS IN THIS EPISODE
 - BLOT: exactly the Blot of her character sheet in this chat. Tall slim adult paper girl, about 7 heads tall, never chibi. Face of pure matte BLACK paper, not grey. Long POINTED EARS showing through her long black paper hair, hood, two glowing white eyes without pupils, mouth a simple dark cut. Red scarf, torn black cloak whose lower edge drips like ink, belt with TWO small daggers. No writing on her body, nothing glows on her, no strip on her chest.
-- CREASE (sheet 1, figure 4): the same knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
+- CREASE: exactly the pale knight of the episode 4 images 5-8 in this chat (same helmet, same face with grey moustache, same layered pale armour and belt). He is the knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
 - ERALL (sheet 2, figure 1): small lean wild fox folded from pure white paper, narrow amber eyes, long tail with a worn PINK RUBBER ERASER tip. Wild animal, never smiling, never cute.
-- TIMMEL AS A BLANK: the same young guard with the round brimmed helmet and spear, everything pale grey-white and slightly water-warped, face is a blank paper mask with two empty dark eye holes and NO mouth, no strip.
+- TIMMEL AS A BLANK: the same young guard as in the episode 2 images of this chat, with the same round brimmed helmet and spear, everything pale grey-white and slightly water-warped, face is a blank paper mask with two empty dark eye holes and NO mouth, no strip.
 - THE BLANK: exactly the white crowd of the episode 3 images. Pale grey-white paper townsfolk and soldiers, slightly water-warped, faces are blank paper masks with two empty dark eye holes and NO mouth, arms hanging.
 
 LOCKS: these things must be identical between the named images
 - Images 1 and 4: the same gnome, the same desk, the same white fox with the pink eraser tail tip.
 - Images 2, 3 and 4: Blot sits in the same place against the same wall.
 - Images 5 and 6 are the same spot seen from the same camera: in 5 the bridge stands, in 6 the bridge is gone.
+- The black fingerprint mark on Crease's chest plate is the same mark in the same place as in episode 4 image 6.
 - Images 7 and 8: the same white Timmel with the same round brimmed helmet and spear.
 
 IMAGE 1 — WIDE, close on the desk. An open desk drawer. The gnome lifts a small white paper fox out of it in his cupped hand and holds it near his face, whispering to it, eyes narrowed. The fox's pink eraser tail hangs down between his fingers.
