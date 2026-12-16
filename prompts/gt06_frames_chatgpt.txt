@@ -3,7 +3,7 @@ EPISODE 6 of the paper theatre film, "Daughter". 8 images.
 Generate images 1-4 now, all four in this one reply, one after another. Then stop and wait for my "next" and generate the rest. Do not ask questions.
 Output: SEPARATE vertical images, 2:3, full size. Never a collage, grid, panels or zip.
 
-REFERENCES: use the character sheets and frames already made in this chat. Sheets needed: Blot, King Glyph, Erall the fox, Sir Origan, the town sheet (Blank child).
+REFERENCES: I attached four reference images: (A) Blot's character sheet, (B) the episode 4 close-up of Blot holding the knight's face, (C) the Crossed-Out king from episode 1, (D) the white fox from episode 5. Copy Blot from A and B, the king from C, the fox from D. Also use the character sheets and frames already made in this chat. Sheets needed: Blot, King Glyph, Erall the fox, Sir Origan, the town sheet (Blank child).
 
 WORLD (same as every image in this chat)
 - A huge old book in cracked dark brown leather lies open in the MIDDLE on a worn dark wooden desk, both covers flat. A small paper theatre stage rises from the centre of the spread: layered crumpled paper in slate grey, charcoal and deep blue, cut-paper medieval town with tiny warm windows, pale paper moon, two paper pillars with an arch. Never white, never glowing.
@@ -20,7 +20,7 @@ SHOT TYPES
 - TOP-DOWN: almost straight from above, the gnome's own point of view down at the book and the stage.
 - CLOSE-UP: a face or hands fill the frame, paper texture visible.
 
-CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; no blood; no sparkles or magic beams; no characters I did not ask for (paper campfire flames are allowed in this episode).
+CHECK BEFORE OUTPUT: never more hands than people, five fingers each; no text, letters, numbers, watermarks or borders; NO theatre curtains, no carved frame, no drapes anywhere; no blood; no sparkles or magic beams; no characters I did not ask for (paper campfire flames are allowed in this episode).
 
 CONTINUITY (most important)
 - A character looks the same in every image of this episode: same face, helmet, clothes, height. Once you draw someone, copy that look in the next images.
@@ -28,12 +28,12 @@ CONTINUITY (most important)
 - Paper only: crumpled layered paper with visible fibres and folds. Never smooth, never plastic, never anime or chibi, no big heads.
 
 CHARACTERS IN THIS EPISODE
-- BLOT: exactly the Blot of her character sheet in this chat. Tall slim adult paper girl, about 7 heads tall, never chibi. Face of pure matte BLACK paper, not grey. Long POINTED EARS showing through her long black paper hair, hood, two glowing white eyes without pupils, mouth a simple dark cut. Red scarf, torn black cloak whose lower edge drips like ink, belt with TWO small daggers. No writing on her body, nothing glows on her, no strip on her chest.
-- KING GLYPH, the Crossed-Out: tall, gold crown with plain sharp spikes, grey paper face with beard, torn plain red cloak, pale grey paper robe-armour, ONE thick black ink stroke from shoulder to hip that half erases his face.
-- ERALL (sheet 2, figure 1): small lean wild fox folded from pure white paper, narrow amber eyes, long tail with a worn PINK RUBBER ERASER tip. Wild animal, never smiling, never cute.
+- BLOT: exactly the Blot of references A and B: soft crumpled layered matte black paper with visible fibres, natural rounded face, round eyes, hair of thin torn paper strips. NOT flat, NOT angular, NOT anime. Tall slim adult paper girl, about 7 heads tall, never chibi. Face of pure matte BLACK paper, not grey. Long POINTED EARS showing through her long black paper hair, hood, two glowing white eyes without pupils, mouth a simple dark cut. Red scarf, torn black cloak whose lower edge drips like ink, belt with TWO small daggers. No writing on her body, nothing glows on her, no strip on her chest.
+- KING GLYPH, the Crossed-Out: exactly the king of reference C: tall, gold crown with plain sharp spikes, grey paper face with beard, torn plain red cloak, pale grey paper robe-armour, ONE thick black ink stroke from shoulder to hip that half erases his face.
+- ERALL: exactly the fox of reference D: small lean wild fox folded from flat white paper with sharp origami folds, NOT fluffy, narrow amber eyes, long tail with a worn PINK RUBBER ERASER tip. Wild animal, never smiling, never cute.
 - THE BLANK: exactly the white crowd of the episode 3 images. Pale grey-white paper townsfolk and soldiers, slightly water-warped, faces are blank paper masks with two empty dark eye holes and NO mouth, arms hanging.
 - THE BLANK CHILD: small pale grey-white child, face is a blank paper mask with two empty dark eye holes and NO mouth, with a clean rectangular hole cut through its chest.
-- CREASE (sheet 1, figure 4): the same knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
+- CREASE: exactly the pale knight of the episode 4 images 5-7 and episode 5 image 6 in this chat (open helmet, face with grey moustache, never a closed visor). He is the knight after the rain: armour washed pale and blank, no crest, no glowing strip, and ONE black ink fingerprint mark on his chest plate. Serious tired face.
 
 LOCKS: these things must be identical between the named images
 - Images 1, 3, 6 and 7 are the same campsite with the same small campfire in the same place.
