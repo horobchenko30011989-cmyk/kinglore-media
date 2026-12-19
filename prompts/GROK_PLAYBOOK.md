@@ -60,3 +60,12 @@ Base tail for every video prompt (make_pack adds it):
 - Read prompts/GROK_BUDGET.txt before every generation. Wrong date, STOP or unreadable = do nothing.
 - Daily cap = 12% of the weekly limit; 16% of the week stays in reserve. Count every launch, failed ones too.
 - Max 2 attempts per clip. Never loop until it works. Never redo a clip that is already on the branch.
+
+## 7. Lessons of 19.12.2026 (gnome tales season 1: 95 launches, 92 clips, 3 FAIL)
+- First-try pass rate from accepted stills with a "camera moves, figures barely move" prompt: 89 of 92. Keep that prompt skeleton.
+- Grok keeps the source aspect (2:3 gave 768×1152) whatever is chosen in the menu. Draw stills in the delivery aspect or plan the crop.
+- All three FAILs were face or head morphs on a push-in: a paper face turned human with teeth, a hood grew ears, a second face appeared inside a glowing chest. For a paper-faced character write "her face stays flat dark paper, no teeth, no skin" and avoid "push-in toward her face" when the face is already large in the still.
+- When the still shows an open book and the camera moves toward it, Grok writes text lines on the pages. Add: "the book pages stay blank the whole time, no lines, no writing; the camera never tilts down to the book".
+- A prop attached to a character (the fox's eraser tail) can stretch or detach. Name it: "stays attached, stays short".
+- A clip is 6 s. A line longer than 6.5 s needs a second take or a second still planned at the prompt stage, not a slow-down in the edit.
+- QA note per clip must say up to which second the clip is good: that number goes straight into the edit plan.
