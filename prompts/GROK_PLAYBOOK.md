@@ -54,13 +54,6 @@ Base tail for every video prompt (make_pack adds it):
 2. Contact sheet of all frames: paper texture, number of figures, eyes, borders, text, geography, lore.
 3. Each clip at 1 frame per second: morphs, extra figures, hands and objects. Take b, a trim or a crop instead of a redo whenever possible.
 
-## Resource Manager (owner, 2026-12-15)
-- On 2026-12-13 the queue ran 13 jobs in one day (129 images + 134 clips delivered) and the weekly Grok limit was gone.
-- Grok now makes VIDEO ONLY, from images made and checked elsewhere (OpenAI). No images, sheets, scripts or prompts in Grok.
-- Read prompts/GROK_BUDGET.txt before every generation. Wrong date, STOP or unreadable = do nothing.
-- Daily cap = 12% of the weekly limit; 16% of the week stays in reserve. Count every launch, failed ones too.
-- Max 2 attempts per clip. Never loop until it works. Never redo a clip that is already on the branch.
-
 ## 7. Lessons of 19.12.2026 (gnome tales season 1: 95 launches, 92 clips, 3 FAIL)
 - First-try pass rate from accepted stills with a "camera moves, figures barely move" prompt: 89 of 92. Keep that prompt skeleton.
 - Grok keeps the source aspect (2:3 gave 768×1152) whatever is chosen in the menu. Draw stills in the delivery aspect or plan the crop.
@@ -69,3 +62,14 @@ Base tail for every video prompt (make_pack adds it):
 - A prop attached to a character (the fox's eraser tail) can stretch or detach. Name it: "stays attached, stays short".
 - A clip is 6 s. A line longer than 6.5 s needs a second take or a second still planned at the prompt stage, not a slow-down in the edit.
 - QA note per clip must say up to which second the clip is good: that number goes straight into the edit plan.
+
+## 8. Lessons of 20.12.2026 (Paper Worlds «Secrets of Nature»: 120 clips, about 136 launches, 13 FAIL)
+- First-try pass was about 89 % again (107 of 120). Animals from paper stills stayed paper: no fur or plastic in any clip.
+- Cutaway and diagram stills fail most (rumen, termite gut, manatee lungs): Grok keeps "animating" the contents until they turn into something else. Write "the shapes inside do not change form, only drift slightly; camera move only" and plan to use the first 3 s.
+- Counted objects drift: 4 cubes became 3, 3 bubbles became 10, eggs appeared under a penguin, a second cow walked in. State the number and add "the count stays the same for the whole shot; nothing new enters the frame".
+- A flat or short body part goes thin and pointed when it moves (manatee paddle tail, three FAILs in one video). Name the part and its shape in the motion text: "broad rounded paddle tail keeps its shape".
+- Direction of travel must be written as body mechanics, not as a goal. "Rolls its ball away" gave a beetle walking head first; "walks backward, hind legs on the ball, head pointing away from the ball" worked on the retry.
+- Background animals wander toward the subject after about 3 s (rival beetles, hippos, giraffes merging). Add "background animals stay where they are".
+- An action that needs a prop to change place (bird puts the cap down, pushes a stick into the wall) mostly does not happen: the animal only leans. Do not build a line of narration on such an action; show the result in the still instead.
+- A third attempt can work where the second repeated the fault, if the still is simple and the text asks for less motion ("stands in the centre and nudges the ball"). Ask for less, not for more detail.
+- Some downloads fail though the clip exists: download again from the same chat before spending a launch.
